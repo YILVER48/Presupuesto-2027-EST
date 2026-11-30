@@ -195,6 +195,14 @@ button { font: inherit; }
 .budget-table tr.total-row td:first-child {
   background-color: rgba(24, 116, 93, .12);
 }
+.budget-table tr.projection-highlight td {
+  color: #49350c;
+  font-weight: 700;
+  background-color: #d6aa32;
+}
+.budget-table tr.projection-highlight td:first-child {
+  background-color: #d6aa32;
+}
 .table-empty { padding: 38px 24px; color: var(--muted); text-align: center; }
 
 .image-stage { min-height: min(68vh, 640px); display: grid; place-items: center; overflow: auto; padding: 20px; background: #f0f3f1; }

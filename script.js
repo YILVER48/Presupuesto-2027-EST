@@ -153,6 +153,9 @@
       if (/^total\b/i.test(rowLabel)) {
         tr.className = "total-row";
       }
+      if (/^(utilidad antes de impuestos|impuesto de renta|utilidad neta)$/i.test(rowLabel)) {
+        tr.classList.add("projection-highlight");
+      }
       for (let column = 0; column < columnCount; column += 1) {
         const td = document.createElement("td");
         td.textContent = row[column] == null ? "" : String(row[column]);
