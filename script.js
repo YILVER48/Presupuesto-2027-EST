@@ -32,63 +32,29 @@
   };
 
   const VOLUMETRY_ROWS = [
-    ["Certificado de Tradición Moto", "50", "135", "218", "291", "305", "378", "406", "1.783"],
-    ["Certificado de Tradición Vehículo", "123", "356", "476", "532", "647", "835", "697", "3.666"],
-    ["Duplicado Licencia Conducción Vehículo", "554", "668", "803", "829", "841", "1.043", "788", "5.526"],
-    ["Duplicado de Licencia de Tránsito Motocicletas", "70", "104", "193", "321", "357", "396", "396", "1.837"],
-    ["Duplicado de Placas Moto", "20", "33", "108", "145", "170", "246", "270", "992"],
-    ["Expedición de fotocopias sin autenticar (ITC)", "19", "76", "122", "137", "149", "225", "228", "956"],
-    ["Expedición Licencia de Conducción por Cambio de Documento Vehículo", "76", "167", "208", "299", "530", "399", "213", "1.892"],
-    ["Expedición Licencia de Conducción por Cambio de Documento Moto", "1.149", "2.012", "2.828", "3.212", "2.316", "2.447", "2.514", "16.478"],
-    ["Expedición Licencia Primera Vez Moto", "1.149", "2.012", "2.828", "3.212", "2.316", "2.447", "2.514", "16.478"],
-    ["Expedición Licencia Primera Vez Vehículo", "2.144", "4.043", "4.915", "4.690", "2.876", "2.965", "2.977", "24.610"],
-    ["Inscripción Persona Natural o Jurídica", "4.808", "8.456", "8.290", "6.723", "6.731", "7.076", "6.309", "48.393"],
-    ["Inscripción de Prenda Vehículo", "459", "312", "221", "268", "250", "356", "363", "2.229"],
-    ["Levantamiento de Prenda Vehículo", "358", "588", "804", "697", "804", "926", "855", "5.032"],
-    ["Matrícula Inicial Motocicleta", "2.128", "3.825", "6.778", "5.828", "5.793", "6.397", "6.847", "37.596"],
-    ["Matrícula Inicial Motocicleta con Prenda", "35", "113", "262", "244", "483", "650", "823", "2.610"],
-    ["Matrícula Inicial Vehículo con Prenda", "168", "315", "567", "346", "456", "577", "494", "2.949"],
-    ["Matrícula Inicial Vehículo Particular", "401", "307", "334", "237", "321", "363", "324", "2.287"],
-    ["Matrícula Inicial Vehículo público", "173", "139", "247", "234", "253", "294", "327", "1.607"],
-    ["Matrícula Inicial Vehículo público con Prenda", "79", "79", "109", "123", "228", "278", "250", "1.376"],
-    ["Modificación de datos de inscripción de persona natural o jurídica, pública o privad.", "606", "855", "1.236", "1.761", "2.214", "2.008", "2.054", "10.734"],
-    ["Radicación de Cuenta Vehículo", "104", "172", "336", "313", "338", "476", "331", "2.070"],
-    ["Recategorización Licencia de Conducción hacia atrás Vehículo", "109", "240", "452", "698", "511", "590", "622", "3.222"],
-    ["Refrendación Licencia Conducción Moto", "49", "360", "1.483", "5.785", "3.453", "2.967", "2.431", "16.528"],
-    ["Refrendación Licencia Conducción Vehículo", "3.729", "4.701", "5.749", "12.091", "13.582", "10.932", "7.833", "58.617"],
-    ["Tarjeta de Operación Individual (Renovación)", "72", "5", "233", "232", "227", "224", "173", "1.166"],
-    ["Traspaso Moto", "762", "1.600", "2.536", "2.891", "3.182", "3.881", "3.947", "18.799"],
-    ["Traspaso de Vehículo", "594", "1.345", "1.412", "1.676", "1.805", "2.302", "2.259", "11.393"]
+    ["Expedición Licencia Primera Vez Moto", "2.012", "2.828", "3.212", "2.316", "2.447", "2.352", "3.189"],
+    ["Expedición Licencia Primera Vez Vehículo", "4.043", "4.915", "4.690", "2.876", "2.965", "3.536", "3.929"],
+    ["Inscripción Prenda Vehículo", "314", "281", "339", "316", "454", "769", "881"],
+    ["Levantamiento de Prenda Vehículo", "589", "810", "735", "838", "944", "1.027", "1.100"],
+    ["Matrícula Inicial Moto", "3.938", "7.040", "6.072", "6.276", "7.047", "9.226", "10.010"],
+    ["Matrícula Inicial Vehículo", "840", "1.477", "1.049", "1.258", "1.462", "1.661", "1.910"],
+    ["Refrendación Licencia Conducción Moto", "360", "1.483", "5.785", "3.453", "2.967", "2.431", "9.865"],
+    ["Refrendación Licencia Conducción Vehículo", "4.701", "5.749", "12.091", "13.582", "10.932", "9.132", "9.865"],
+    ["Traspaso Moto", "1.600", "2.536", "2.891", "3.182", "3.881", "4.601", "5.283"],
+    ["Traspaso de Vehículo", "1.345", "1.412", "1.676", "1.805", "2.302", "2.639", "3.004"]
   ];
 
   const DEMAND_RANKING = [
-    ["1", "Refrendación Licencia Conducción Vehículo", "58.617"],
-    ["2", "Inscripción Persona Natural o Jurídica", "48.393"],
-    ["3", "Matrícula Inicial Motocicleta", "37.596"],
-    ["4", "Expedición Licencia Primera Vez Vehículo", "24.610"],
-    ["5", "Traspaso Moto", "18.799"],
-    ["6", "Refrendación Licencia Conducción Moto", "16.528"],
-    ["7", "Expedición Licencia de Conducción por Cambio de Documento Moto", "16.478"],
-    ["8", "Expedición Licencia Primera Vez Moto", "16.478"],
-    ["9", "Traspaso de Vehículo", "11.393"],
-    ["10", "Modificación de datos de inscripción de persona natural o jurídica, pública o privad.", "10.734"],
-    ["11", "Duplicado Licencia Conducción Vehículo", "5.526"],
-    ["12", "Levantamiento de Prenda Vehículo", "5.032"],
-    ["13", "Certificado de Tradición Vehículo", "3.666"],
-    ["14", "Recategorización Licencia de Conducción hacia atrás Vehículo", "3.222"],
-    ["15", "Matrícula Inicial Vehículo con Prenda", "2.949"],
-    ["16", "Matrícula Inicial Motocicleta con Prenda", "2.610"],
-    ["17", "Matrícula Inicial Vehículo Particular", "2.287"],
-    ["18", "Inscripción de Prenda Vehículo", "2.229"],
-    ["19", "Radicación de Cuenta Vehículo", "2.070"],
-    ["20", "Expedición Licencia de Conducción por Cambio de Documento Vehículo", "1.892"],
-    ["21", "Duplicado de Licencia de Tránsito Motocicletas", "1.837"],
-    ["22", "Certificado de Tradición Moto", "1.783"],
-    ["23", "Matrícula Inicial Vehículo público", "1.607"],
-    ["24", "Matrícula Inicial Vehículo público con Prenda", "1.376"],
-    ["25", "Tarjeta de Operación Individual (Renovación)", "1.166"],
-    ["26", "Duplicado de Placas Moto", "992"],
-    ["27", "Expedición de fotocopias sin autenticar (ITC)", "956"]
+    ["1", "Refrendación Licencia Conducción Vehículo"],
+    ["2", "Matrícula Inicial Moto"],
+    ["3", "Expedición Licencia Primera Vez Vehículo"],
+    ["4", "Traspaso Moto"],
+    ["5", "Refrendación Licencia Conducción Moto"],
+    ["6", "Traspaso de Vehículo"],
+    ["7", "Expedición Licencia Primera Vez Moto"],
+    ["8", "Matrícula Inicial Vehículo"],
+    ["9", "Levantamiento de Prenda Vehículo"],
+    ["10", "Inscripción Prenda Vehículo"]
   ];
 
   function findVolumetryRow(name) {
@@ -400,7 +366,7 @@
                   <span class="demand-eyebrow">RANKING ACUMULADO</span>
                   <h2 id="demandTitle">Trámites con mayor demanda</h2>
                 </div>
-                <span class="demand-period">2020 — 2026</span>
+                <span class="demand-period">2021 — 2027</span>
               </div>
               <div class="demand-grid" data-role="demand-grid"></div>
             </section>
@@ -410,7 +376,7 @@
     );
 
     const grid = contentView.querySelector("[data-role='demand-grid']");
-    DEMAND_RANKING.forEach(([rank, name, total]) => {
+    DEMAND_RANKING.forEach(([rank, name]) => {
       const row = findVolumetryRow(name);
       const card = document.createElement("button");
       card.type = "button";
@@ -426,7 +392,10 @@
       const cardTitle = document.createElement("strong");
       cardTitle.textContent = name;
       const cardTotal = document.createElement("b");
-      cardTotal.textContent = total;
+      const totalValue = row
+        ? row.slice(1).reduce((sum, value) => sum + Number(String(value).replaceAll(".", "")), 0)
+        : 0;
+      cardTotal.textContent = totalValue.toLocaleString("es-CO");
       const cardLabel = document.createElement("small");
       cardLabel.textContent = "Trámites acumulados";
       cardContent.append(cardTitle, cardTotal, cardLabel);
@@ -442,8 +411,8 @@
     if (!row) return;
 
     const detail = contentView.querySelector("[data-role='tramite-detail']");
-    const years = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"];
-    const values = row.slice(1, 8).map((value) => Number(String(value).replaceAll(".", "")));
+    const years = ["2021", "2022", "2023", "2024", "2025", "2026", "2027"];
+    const values = row.slice(1).map((value) => Number(String(value).replaceAll(".", "")));
     const maxValue = Math.max(...values);
 
     detail.innerHTML = "";
@@ -457,7 +426,8 @@
     headingCopy.append(eyebrow, title);
     const total = document.createElement("div");
     total.className = "detail-total";
-    total.innerHTML = `<strong>${row[8]}</strong><span>Total acumulado</span>`;
+    const totalValue = values.reduce((sum, value) => sum + value, 0);
+    total.innerHTML = `<strong>${totalValue.toLocaleString("es-CO")}</strong><span>Total acumulado</span>`;
     heading.append(headingCopy, total);
 
     const chart = document.createElement("div");
@@ -471,6 +441,10 @@
       track.className = "year-bar-track";
       const fill = document.createElement("span");
       fill.style.height = `${Math.max(12, (values[index] / maxValue) * 100)}%`;
+      if (year === "2027") {
+        item.className = "year-bar year-bar-projection";
+        fill.style.background = "linear-gradient(180deg, #d6aa32, #a97812)";
+      }
       track.append(fill);
       const label = document.createElement("small");
       label.textContent = year;

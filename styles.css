@@ -326,7 +326,7 @@ button { font: inherit; }
 .year-chart {
   height: 390px;
   display: grid;
-  grid-template-columns: repeat(7, minmax(38px, 1fr));
+  grid-template-columns: repeat(8, minmax(34px, 1fr));
   align-items: end;
   gap: 8px;
   margin-top: 28px;
@@ -367,6 +367,11 @@ button { font: inherit; }
   padding-top: 8px;
   color: #73817e;
   font-size: 8px;
+}
+.year-bar-projection small,
+.year-bar-projection strong {
+  color: #a97812;
+  font-weight: 800;
 }
 .data-section {
   min-width: 0;
@@ -432,8 +437,26 @@ button { font: inherit; }
   min-width: 230px;
 }
 
-.footer { min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid rgba(22, 43, 55, .12); color: #79858a; font-size: 9px; letter-spacing: .04em; }
+.footer {
+  min-height: 48px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 7px 14px;
+  border-top: 1px solid rgba(22, 43, 55, .12);
+  color: #79858a;
+  font-size: 9px;
+  letter-spacing: .04em;
+}
+.footer-info { text-align: left; }
+.footer-title { text-align: center; white-space: nowrap; }
 .footer i { padding: 0 4px; color: #5e9d82; font-style: normal; }
+.author-name {
+  color: #18745d;
+  font-weight: 700;
+  text-align: right;
+}
 
 @keyframes appear { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
 
@@ -483,7 +506,7 @@ button { font: inherit; }
   .year-chart { height: 330px; }
   .detail-heading h2 { font-size: 15px; }
   .data-section { padding: 12px; }
-  .footer { min-height: 44px; font-size: 8px; }
+  .footer { min-height: 44px; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 6px; padding: 7px 4px; font-size: 7px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
