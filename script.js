@@ -17,7 +17,7 @@
       subtitle: "Libro ejecutado",
       workbookUrl: "PRESUPUESTO EJECUTADO 2026.xlsx",
       sheetName: "PPTO 2023 BASE 2022",
-      displayColumns: [0, 39, 40, 41],
+      displayColumns: [0, 40, 41, 42],
       headerMarker: "% CUMPLIMIENTO"
     }
   };
@@ -215,14 +215,9 @@
       .filter((row, index) => index === 0 || row.some((value) => String(value).trim() !== ""));
     tableContainer.replaceChildren(renderSheet(tableRows, budget.sheetName));
     const status = contentView.querySelector("[data-role='sheet-status']");
-    const sheetName = document.createElement("span");
-    sheetName.append("Hoja: ");
-    const sheetNameStrong = document.createElement("strong");
-    sheetNameStrong.textContent = budget.sheetName;
-    sheetName.append(sheetNameStrong);
     const rowCount = document.createElement("span");
     rowCount.textContent = `${Math.max(0, tableRows.length - 1).toLocaleString("es-CO")} registros · ${sourceLabel}`;
-    status.replaceChildren(sheetName, rowCount);
+    status.replaceChildren(rowCount);
     const notice = contentView.querySelector("[data-role='sheet-message']");
     notice.hidden = true;
   }
@@ -270,7 +265,7 @@
     showContent(
       budget.title,
       budget.eyebrow,
-      `${budget.subtitle} · hoja ${budget.sheetName}`,
+      budget.subtitle,
       {
         actions: "",
         content: `
